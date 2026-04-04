@@ -260,4 +260,5 @@ def main():
 
     traindiseasemodel()
 
-    
+    #for making predictions
+    #predictdisease(<imgpath>)
